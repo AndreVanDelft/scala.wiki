@@ -10,5 +10,6 @@ Both of them should use the [Gradle](http://www.gradle.org) build tool during th
 
 SubScript Core developers also use Git during their work. See [git cheat sheet](https://training.github.com/kit/downloads/github-git-cheat-sheet.pdf) for the most used git commands.
 
-* [The cheat sheet](https://github.com/AndreVanDelft/scala/wiki/SubScript-Core-developer's-cheat-sheet) of a SubScript Core developer describes the most vital operations of the development cycle in a concise manner.
+Some useful information to get started:
+* [The commands cheat sheet](https://github.com/AndreVanDelft/scala/wiki/SubScript-Core-developer's-cheat-sheet) describes the most used commands for both Core and Application developers.
 * Some common tasks are defined in [the manuals](https://github.com/AndreVanDelft/scala/wiki/Manuals).
