@@ -1,5 +1,12 @@
-Welcome to Scala! Useful pages in this wiki:
-* [Pull Request Policy](https://github.com/scala/scala/wiki/Pull-Request-Policy) that explains what you need to do for your pull request to be accepted
-* [Git Quick Guide](https://github.com/scala/scala/wiki/Git)
+Welcome to SubScript!
 
+This wiki describes the development of applications using SubScript, as well as the development of SubScript itself. It covers mostly a technical information defining how to do this or that operation.
 
+We distinguish two types of SubScript developers:
+* **Application developers** - people who use SubScript to develop their applications
+* **Core developers** - people who develop SubScript itself
+
+Both of them should use [Gradle](http://www.gradle.org) build tool during their work. In order to install it, please see the [installation guide](http://www.gradle.org/docs/current/userguide/installation.html).
+
+* [The cheat sheet](https://github.com/AndreVanDelft/scala/wiki/SubScript-Core-developer's-cheat-sheet) of a SubScript Core developer describes the most vital operations of the development cycle in a concise manner.
+* Some common tasks are defined in [the manuals](https://github.com/AndreVanDelft/scala/wiki/Manuals)
