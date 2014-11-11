@@ -9,4 +9,4 @@ We distinguish two types of SubScript developers:
 Both of them should use [Gradle](http://www.gradle.org) build tool during their work. In order to install it, please see the [installation guide](http://www.gradle.org/docs/current/userguide/installation.html).
 
 * [The cheat sheet](https://github.com/AndreVanDelft/scala/wiki/SubScript-Core-developer's-cheat-sheet) of a SubScript Core developer describes the most vital operations of the development cycle in a concise manner.
-* Some common tasks are defined in [the manuals](https://github.com/AndreVanDelft/scala/wiki/Manuals)
+* Some common tasks are defined in [the manuals](https://github.com/AndreVanDelft/scala/wiki/Manuals).
