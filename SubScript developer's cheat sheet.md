@@ -4,9 +4,10 @@ These commands are used when working with **projects that use SubScript**.
 
 |Operation|Command|Description|
 |---------|-------|-----------|
-|Build|```gradle build```|Builds the project - compiles it and then creates a jar-file with the bytecode.|
-|Run|```gradle run```|Runs the project.|
-|Debug|```gradle debug```|Launches SubScript Debugger to debug the project.|
+|Build|```ant build```|Builds the project - compiles it and then creates a jar-file with the bytecode.|
+|Run|```ant run```|Runs the project.|
+|Debug|```ant debug```|Launches SubScript Debugger to debug the project.|
+|Clean everything|```ant all.clean```|Removes all the compiled class files, including the locker.|
 
 ## Core developer's commands
 These commands are used when working with **SubScript distribution**.
