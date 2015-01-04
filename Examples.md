@@ -1,7 +1,7 @@
 * [AB](https://github.com/scala-subscript/ab-example.git)
 * [ABC](https://github.com/scala-subscript/abc-example.git)
 * [Bag](https://github.com/scala-subscript/bag-example.git)
-* [Bag AB](https://github.com/scala-subscript/bag_ab-example/.git)
+* [Bag AB](https://github.com/scala-subscript/bag_ab-example.git)
 * [Hello 1 World](https://github.com/scala-subscript/hello_1_world-example.git)
 * [Hello World](https://github.com/scala-subscript/helloworld-example.git)
 * [Lookup Frame](https://github.com/scala-subscript/lookupframe-example.git)
