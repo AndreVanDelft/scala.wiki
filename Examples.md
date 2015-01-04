@@ -7,3 +7,4 @@
 * [Lookup Frame](https://github.com/scala-subscript/lookupframe-example.git)
 * [Lookup Frame 2](https://github.com/scala-subscript/lookupframe2-example.git)
 * [Ping Pong](https://github.com/scala-subscript/pingpong-example.git)
+* [Game of Life](https://github.com/scala-subscript/life-example.git)
