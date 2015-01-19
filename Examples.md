@@ -1,9 +1,9 @@
 # List of examples
-* [AB](https://github.com/scala-subscript/ab-example.git)
-* [Hello World](https://github.com/scala-subscript/helloworld-example.git)
-* [Lookup Frame](https://github.com/scala-subscript/lookupframe-example.git)
-* [Ping Pong](https://github.com/scala-subscript/pingpong-example.git)
-* [Game of Life](https://github.com/scala-subscript/life-example.git)
+* [Hello World](https://github.com/scala-subscript/helloworld-example.git) - to get started
+* [Lookup Frame](https://github.com/scala-subscript/lookupframe-example.git) - as known from the presentations
+* [Game of Life](https://github.com/scala-subscript/life-example.git) - larger GUI example
+* [Ping Pong](https://github.com/scala-subscript/pingpong-example.git) - small actor example
+* [AB](https://github.com/scala-subscript/ab-example.git) - small demos, especially for ACP students and researchers
 
 # Running the examples
 In order to see all examples available in a cloned repository, run `./gradlew list` from the root folder of this repository. In order to run an example, run `./gradlew execute -Pexample=$name` where $name is any name from the `./gradlew list` command output.
