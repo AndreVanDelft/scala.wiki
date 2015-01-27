@@ -7,6 +7,7 @@ Some SubScript example applications have been grouped in small Github repositior
 * [Game of Life](https://github.com/scala-subscript/life-example.git) - larger GUI example
 * [Ping Pong](https://github.com/scala-subscript/pingpong-example.git) - small actor example
 * [AB](https://github.com/scala-subscript/ab-example.git) - small demos, especially for ACP students and researchers
+* [Twitter Search](https://github.com/scala-subscript/subscript-twitter-search) - demonstration of the dataflow
 
 # Building and Executing
 The presented list has links to Github repositories. You can clone such example repositories to your own desktop in a local workspace folder, using standard Git commands. 
