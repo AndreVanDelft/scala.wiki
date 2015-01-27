@@ -12,8 +12,7 @@ Some SubScript example applications have been grouped in small Github repositior
 # Building and Executing
 The presented list has links to Github repositories. You can clone such example repositories to your own desktop in a local workspace folder, using standard Git commands. 
 
-To see all examples available in a cloned repository, run `./gradlew list` from the root folder of that repository. 
+To compile&run most examples, execute `./gradlew run` from its root folder.
 
-To execute an example, run `./gradlew execute -Pexample=$name` where $name is any name from the `./gradlew list` command output.
-
-For example, `./gradlew execute -Pexample=Bag_AB_loops` will run `Bag_AB_loops` example, provided it is contained in the `./gradlew list` output.
+'AB' is a group of examples; to see all of its elements, execute `./gradlew list` from its root folder; to run one of its elements execute `./gradlew execute -Pexample=$name` where $name is any of those listed names.
+For example, `./gradlew execute -Pexample=Bag_AB_loops` will run `Bag_AB_loops` example.
